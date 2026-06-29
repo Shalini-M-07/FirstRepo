@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lipstick Market</title>
+    <style>
+        .main_pic{
+            width: 900px;
+            height: 600px;
+            margin-left: 18%;
+        }
+        .heading{
+            text-align: center;
+            color: white;
+            text-shadow: 5px 5px 5px black;
+        }
+        body{
+            background:linear-gradient(to right, rgb(53, 1, 1),rgb(114, 4, 61),rgb(119, 68, 2))
+        }
+        h3{
+            color:white;
+            text-align: center;
+        }
+        .allProduct{
+            display: flex;
+            justify-content: space-evenly;
+        }
+
+        .eachProduct img{
+            width: 390px;
+            height: 425px;
+        }
+        .order{
+            height: 30px;
+            width: 200px;
+            border-radius: 500px;
+            
+        }
+        .Lipstick_Colour{
+            height: 30px;
+            width: 150px;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            text-align: center;
+            margin: 10px auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .eachProduct{
+            text-align:center;
+        }
+        .allProduct:hover{
+            
+            transform: scale(0.9);
+        }
+        .eachProduct:hover {
+            background: linear-gradient(to left, rgb(53, 1, 1),rgb(114, 4, 61),rgb(119, 68, 2));
+            /* transform: translateY(10px); */
+            transform: rotate(5deg);
+            
+        }
+        .eachProduct:hover .order{
+            background: linear-gradient(to right, rgb(99, 69, 69),rgb(94, 69, 82),rgb(96, 87, 76));
+            color: white;
+        }
+        /* .main_pic:hover {
+            width: 870px;
+            height: 570px;
+            margin-left: 18%;
+        } */
+    </style>
+</head>
+<body>
+    <h1 class="heading">LIPSTICK MARKET</h1>
+    <img src="https://typsybeauty.com/cdn/shop/files/HC-RR-PP_jpg.jpg?v=1769580615&width=535" alt="typsy Beauty" class="main_pic">
+    <h3>@Lipstick_Market</h3>
+    <div class="allProduct">
+        <div class="eachProduct">
+            <img src="https://www.instyle.com/thmb/qAVirEyb0eOKLgXWA9qAaQZb6OU=/750x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/ins-product-loreal-intense-volume-matte-jthompson-0459-001100e779ce443ea8f7f5022c4b906b.jpeg" alt="lakme">
+            <br>
+            <h3 class="Lipstick_Colour">PalePink </h3>
+            <button class="order">Order</button>
+        </div>
+        <div class="eachProduct">
+            <img src="https://img.freepik.com/free-photo/luxury-lipstick-golden-sculpture-still-life_23-2151983297.jpg?semt=ais_hybrid&w=740&q=80" alt="sisley paris">
+            <br>
+            <h3 class="Lipstick_Colour">Red </h3>
+            
+            <button class="order">Order</button>
+        </div>
+        <div class="eachProduct">
+            <img src="https://imgmediagumlet.lbb.in/media/2024/11/673b313c5c14147a0a12c446_1731932476557.jpg" alt="lovechild">
+            <br>
+            <h3 class="Lipstick_Colour">Salmon</h3>
+            
+            <button class="order">Order</button>
+        </div>
+    </div>
+</body>
+</html>
